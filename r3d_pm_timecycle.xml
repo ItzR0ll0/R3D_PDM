@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<timecycle_modifier_data version="1.000000">
+  <modifier name="r3d_pm_show" numMods="28" userFlags="0">
+    <light_directional_amb_col_r>0.000 1.000</light_directional_amb_col_r>
+    <light_directional_amb_col_g>0.000 1.000</light_directional_amb_col_g>
+    <light_directional_amb_col_b>0.000 1.000</light_directional_amb_col_b>
+    <light_amb_down_wrap>0.300 0.000</light_amb_down_wrap>
+    <light_natural_push>0.000 0.000</light_natural_push>
+    <light_artificial_int_down_col_r>0.970 1.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.985 1.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>1.000 1.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.620 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>0.940 1.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.960 1.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>1.000 1.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.480 0.000</light_artificial_int_up_intensity>
+    <ped_light_col_r>1.000 1.000</ped_light_col_r>
+    <ped_light_col_g>0.930 1.000</ped_light_col_g>
+    <ped_light_col_b>0.880 1.000</ped_light_col_b>
+    <ped_light_mult>0.200 1.000</ped_light_mult>
+    <light_amb_occ_mult>1.200 0.000</light_amb_occ_mult>
+    <ssao_inten>2.200 0.000</ssao_inten>
+    <postfx_bright_pass_thresh_width>0.700 0.000</postfx_bright_pass_thresh_width>
+    <postfx_bright_pass_thresh>0.750 0.000</postfx_bright_pass_thresh>
+    <postfx_intensity_bloom>0.240 0.000</postfx_intensity_bloom>
+    <fog_start>300.000 0.000</fog_start>
+    <temperature>20.000 0.000</temperature>
+    <natural_ambient_multiplier>0.120 0.000</natural_ambient_multiplier>
+    <artificial_int_ambient_multiplier>0.740 0.000</artificial_int_ambient_multiplier>
+    <postfx_exposure_min>0.000 0.000</postfx_exposure_min>
+    <postfx_exposure_max>0.200 0.000</postfx_exposure_max>
+  </modifier>
+  <modifier name="r3d_pm_office" numMods="28" userFlags="0">
+    <light_directional_amb_col_r>0.000 1.000</light_directional_amb_col_r>
+    <light_directional_amb_col_g>0.000 1.000</light_directional_amb_col_g>
+    <light_directional_amb_col_b>0.000 1.000</light_directional_amb_col_b>
+    <light_amb_down_wrap>0.300 0.000</light_amb_down_wrap>
+    <light_natural_push>0.000 0.000</light_natural_push>
+    <light_artificial_int_down_col_r>1.000 1.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.985 1.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>0.960 1.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.640 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>0.960 1.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.950 1.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>0.930 1.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.460 0.000</light_artificial_int_up_intensity>
+    <ped_light_col_r>1.000 1.000</ped_light_col_r>
+    <ped_light_col_g>0.930 1.000</ped_light_col_g>
+    <ped_light_col_b>0.880 1.000</ped_light_col_b>
+    <ped_light_mult>0.200 1.000</ped_light_mult>
+    <light_amb_occ_mult>1.200 0.000</light_amb_occ_mult>
+    <ssao_inten>2.300 0.000</ssao_inten>
+    <postfx_bright_pass_thresh_width>0.700 0.000</postfx_bright_pass_thresh_width>
+    <postfx_bright_pass_thresh>0.750 0.000</postfx_bright_pass_thresh>
+    <postfx_intensity_bloom>0.240 0.000</postfx_intensity_bloom>
+    <fog_start>300.000 0.000</fog_start>
+    <temperature>20.000 0.000</temperature>
+    <natural_ambient_multiplier>0.080 0.000</natural_ambient_multiplier>
+    <artificial_int_ambient_multiplier>0.740 0.000</artificial_int_ambient_multiplier>
+    <postfx_exposure_min>0.050 0.000</postfx_exposure_min>
+    <postfx_exposure_max>0.250 0.000</postfx_exposure_max>
+  </modifier>
+  <modifier name="r3d_pm_back" numMods="28" userFlags="0">
+    <light_directional_amb_col_r>0.000 1.000</light_directional_amb_col_r>
+    <light_directional_amb_col_g>0.000 1.000</light_directional_amb_col_g>
+    <light_directional_amb_col_b>0.000 1.000</light_directional_amb_col_b>
+    <light_amb_down_wrap>0.300 0.000</light_amb_down_wrap>
+    <light_natural_push>0.000 0.000</light_natural_push>
+    <light_artificial_int_down_col_r>0.980 1.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.985 1.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>0.970 1.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.640 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>0.930 1.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.940 1.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>0.920 1.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.460 0.000</light_artificial_int_up_intensity>
+    <ped_light_col_r>1.000 1.000</ped_light_col_r>
+    <ped_light_col_g>0.930 1.000</ped_light_col_g>
+    <ped_light_col_b>0.880 1.000</ped_light_col_b>
+    <ped_light_mult>0.200 1.000</ped_light_mult>
+    <light_amb_occ_mult>1.200 0.000</light_amb_occ_mult>
+    <ssao_inten>2.200 0.000</ssao_inten>
+    <postfx_bright_pass_thresh_width>0.700 0.000</postfx_bright_pass_thresh_width>
+    <postfx_bright_pass_thresh>0.750 0.000</postfx_bright_pass_thresh>
+    <postfx_intensity_bloom>0.240 0.000</postfx_intensity_bloom>
+    <fog_start>300.000 0.000</fog_start>
+    <temperature>20.000 0.000</temperature>
+    <natural_ambient_multiplier>0.050 0.000</natural_ambient_multiplier>
+    <artificial_int_ambient_multiplier>0.720 0.000</artificial_int_ambient_multiplier>
+    <postfx_exposure_min>0.050 0.000</postfx_exposure_min>
+    <postfx_exposure_max>0.250 0.000</postfx_exposure_max>
+  </modifier>
+  <modifier name="r3d_pm_garage" numMods="28" userFlags="0">
+    <light_directional_amb_col_r>0.000 1.000</light_directional_amb_col_r>
+    <light_directional_amb_col_g>0.000 1.000</light_directional_amb_col_g>
+    <light_directional_amb_col_b>0.000 1.000</light_directional_amb_col_b>
+    <light_amb_down_wrap>0.300 0.000</light_amb_down_wrap>
+    <light_natural_push>0.000 0.000</light_natural_push>
+    <light_artificial_int_down_col_r>0.970 1.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.980 1.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>1.000 1.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.680 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>0.920 1.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.930 1.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>0.950 1.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.460 0.000</light_artificial_int_up_intensity>
+    <ped_light_col_r>1.000 1.000</ped_light_col_r>
+    <ped_light_col_g>0.930 1.000</ped_light_col_g>
+    <ped_light_col_b>0.880 1.000</ped_light_col_b>
+    <ped_light_mult>0.200 1.000</ped_light_mult>
+    <light_amb_occ_mult>1.200 0.000</light_amb_occ_mult>
+    <ssao_inten>2.400 0.000</ssao_inten>
+    <postfx_bright_pass_thresh_width>0.700 0.000</postfx_bright_pass_thresh_width>
+    <postfx_bright_pass_thresh>0.750 0.000</postfx_bright_pass_thresh>
+    <postfx_intensity_bloom>0.240 0.000</postfx_intensity_bloom>
+    <fog_start>300.000 0.000</fog_start>
+    <temperature>20.000 0.000</temperature>
+    <natural_ambient_multiplier>0.100 0.000</natural_ambient_multiplier>
+    <artificial_int_ambient_multiplier>0.720 0.000</artificial_int_ambient_multiplier>
+    <postfx_exposure_min>0.000 0.000</postfx_exposure_min>
+    <postfx_exposure_max>0.200 0.000</postfx_exposure_max>
+  </modifier>
+</timecycle_modifier_data>
