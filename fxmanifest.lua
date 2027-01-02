@@ -4,7 +4,7 @@ lua54 'yes'
 
 this_is_a_map 'yes'
 
-version '2.0'
+version '2.1'
 author 'R0ll0_3D'
 description 'Premium Deluxe Motorsport: car dealership with showroom, gallery, offices and workshop, replaces the original building'
 
